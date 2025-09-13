@@ -1,0 +1,3 @@
+@system mkdir bin 2>/dev/null
+@system cp assets/* bin
+@system rm -rf bin/recipe

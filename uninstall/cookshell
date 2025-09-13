@@ -1,0 +1,4 @@
+echo Uninstalling...
+mkdir bin 2>/dev/null
+mv /usr/local/bin/mouse /usr/local/bin/kb bin
+echo Uninstalled

@@ -1,0 +1,4 @@
+# This file will only execute with the cook build system!!!
+@show_logs true
+@import assets/recipe
+@import src/recipe

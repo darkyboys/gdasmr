@@ -1,0 +1,4 @@
+echo Installing...
+mv bin/mouse bin/kb /usr/local/bin
+echo Installed
+echo ""

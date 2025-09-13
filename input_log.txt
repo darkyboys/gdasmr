@@ -1,0 +1,25 @@
+Listening to device: /dev/input/event3
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released
+Key/Button 272 pressed
+Key/Button 272 released

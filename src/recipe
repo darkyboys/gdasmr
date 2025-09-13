@@ -1,0 +1,10 @@
+src/mouse.cc:
+    out = "mouse"
+
+src/kb.cc:
+    lib = [
+        "X11",
+        "Xi"
+    ]
+    compiler_arguments = "-pthread"
+    out = "kb"
